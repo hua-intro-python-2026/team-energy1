@@ -11,3 +11,6 @@ def test_energy_cost_decimal():
 
 def test_energy_cost_random():
     assert energy_cost(250, 0.18) == 45.0
+
+def test_energy_cost_rounding():
+    assert energy_cost(333, 0.146) == 48.62
