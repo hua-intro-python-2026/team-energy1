@@ -9,4 +9,4 @@ def energy_cost(kwh, price_per_kwh):
     Returns:
     float: The total energy cost.
     """
-    return kwh * price_per_kwh
+    return round((kwh * price_per_kwh), 2)
